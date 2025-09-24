@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Jupyter checkpoints (often large)
+.ipynb_checkpoints/
+
+# data / models
+data/
+models/
+*.ckpt
+*.pth
